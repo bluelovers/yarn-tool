@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.0.25](https://github.com/bluelovers/yarn-tool/compare/yarn-tool@3.0.24...yarn-tool@3.0.25) (2026-11-23)
+
+**Note:** Version bump only for package yarn-tool
+
+
+
+
+
 ## [3.0.24](https://github.com/bluelovers/yarn-tool/compare/yarn-tool@3.0.23...yarn-tool@3.0.24) (2026-11-20)
 
 
