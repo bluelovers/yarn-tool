@@ -3,6 +3,16 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.0.27](https://github.com/bluelovers/yarn-tool/compare/yarn-tool@3.0.26...yarn-tool@3.0.27) (2026-11-27)
+
+
+
+### ♻️　Chores
+
+* **package.json:** 新增 npm:install:global 指令以全域安裝 yarn-tool ([37168a7](https://github.com/bluelovers/yarn-tool/commit/37168a7bcc063fbf22070d8a17cc5af93b2dc52b))
+
+
+
 ## [3.0.26](https://github.com/bluelovers/yarn-tool/compare/yarn-tool@3.0.25...yarn-tool@3.0.26) (2026-11-26)
 
 **Note:** Version bump only for package yarn-tool
