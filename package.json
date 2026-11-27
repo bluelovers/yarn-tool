@@ -50,7 +50,7 @@
   "scripts": {
     "test": "jest",
     "install:resetLockfile": "tsx ./bin/yarn-tool install --reset-lockfile",
-    "npm:install:global": "npm i -g yarn-tool@3.0.26 --prefer-online",
+    "npm:install:global": "npm i -g yarn-tool --prefer-online",
     "npm:publish": "node --run version:bump && npm publish",
     "version:bump": "tsx ./bin/yarn-tool version",
     "prepublish:yarn:install": "echo ts-node ./bin/yarn-tool install",
