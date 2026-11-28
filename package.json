@@ -1,6 +1,6 @@
 {
   "name": "yarn-tool",
-  "version": "3.0.27",
+  "version": "3.0.28",
   "description": "yarn/pnpm/lerna cli tool helper - support pnpm and yarn",
   "keywords": [
     "cli",
@@ -72,27 +72,27 @@
   "dependencies": {
     "@bluelovers/fs-json": "^1.0.22",
     "@bluelovers/string-natural-compare": "^2.0.17",
-    "@ts-type/package-dts": "^3.0.17",
+    "@ts-type/package-dts": "^3.0.19",
     "@yarn-tool/detect-package-manager": "^1.0.17",
     "@yarn-tool/find-root": "^2.0.37",
     "@yarn-tool/fix-all": "^3.0.48",
     "@yarn-tool/ncu": "^3.0.29",
-    "@yarn-tool/ncu-ws": "^2.0.33",
+    "@yarn-tool/ncu-ws": "^2.0.34",
     "@yarn-tool/npm-package-arg-util": "^2.0.16",
     "@yarn-tool/pkg-deps-util": "^3.0.29",
     "@yarn-tool/require-resolve": "^4.0.20",
     "@yarn-tool/semver-diff": "^2.0.30",
-    "@yarn-tool/static-file": "^3.0.44",
+    "@yarn-tool/static-file": "^3.0.45",
     "@yarn-tool/table": "^2.0.31",
     "@yarn-tool/update-notifier": "^1.0.55",
-    "@yarn-tool/version-recommended": "^3.0.36",
+    "@yarn-tool/version-recommended": "^3.0.37",
     "@yarn-tool/write-package-json": "^1.0.24",
     "@yarn-tool/ws-find-up-paths": "^1.0.35",
     "@yarn-tool/ws-scope": "^3.0.24",
     "@yarn-tool/yargs-util": "^1.0.23",
     "@yarn-tool/yarnlock": "^3.0.26",
     "@yarn-tool/yarnlock-fs": "^3.0.21",
-    "@yarn-tool/yarnlock-ncu": "^3.0.31",
+    "@yarn-tool/yarnlock-ncu": "^3.0.32",
     "@yarn-tool/yarnlock-parse": "^3.0.21",
     "array-hyper-unique": "^2.1.10",
     "bluebird": "^3.7.2",
@@ -117,7 +117,7 @@
     "synp2": "^1.4.0",
     "terminal-link": "^5.0.0",
     "tslib": "^2.9.1",
-    "upath2": "^3.1.27",
+    "upath2": "^3.1.28",
     "ws-pkg-list": "^3.0.25",
     "ws-root-spawn": "^1.0.63",
     "yargs": "<18 >=17.7.2",
@@ -141,6 +141,6 @@
     "@types/yargs-parser": "^21.0.3",
     "jest": "^30.5.2",
     "ts-jest": "^29.4.15",
-    "ts-type": "^3.0.21"
+    "ts-type": "^3.0.23"
   }
 }

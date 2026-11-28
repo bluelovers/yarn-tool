@@ -3,6 +3,16 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.0.28](https://github.com/bluelovers/yarn-tool/compare/yarn-tool@3.0.27...yarn-tool@3.0.28) (2026-11-28)
+
+
+
+### ♻️　Chores
+
+* **package.json:** 移除 npm:install:global 指令中的版本號限制 ([fb598e4](https://github.com/bluelovers/yarn-tool/commit/fb598e4f125ea08ac5817e9cb0d448b77237532c))
+
+
+
 ## [3.0.27](https://github.com/bluelovers/yarn-tool/compare/yarn-tool@3.0.26...yarn-tool@3.0.27) (2026-11-27)
 
 
