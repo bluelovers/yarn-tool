@@ -24,8 +24,8 @@ importers:
         specifier: ^2.0.37
         version: 2.0.37(ts-toolbelt@9.6.0)
       '@yarn-tool/fix-all':
-        specifier: ^3.0.56
-        version: 3.0.56(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(ts-toolbelt@9.6.0)
+        specifier: ^3.0.57
+        version: 3.0.57(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(ts-toolbelt@9.6.0)
       '@yarn-tool/ncu':
         specifier: ^3.0.29
         version: 3.0.29(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(ts-toolbelt@9.6.0)(typanion@3.14.0)
@@ -45,8 +45,8 @@ importers:
         specifier: ^2.0.30
         version: 2.0.30(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)
       '@yarn-tool/static-file':
-        specifier: ^3.0.50
-        version: 3.0.50(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)
+        specifier: ^3.0.51
+        version: 3.0.51(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)
       '@yarn-tool/table':
         specifier: ^2.0.31
         version: 2.0.31(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)
@@ -90,8 +90,8 @@ importers:
         specifier: <6 >=5.6.2
         version: 5.6.2
       create-yarn-workspaces:
-        specifier: ^3.0.65
-        version: 3.0.65(@types/bluebird@3.5.42)(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(ts-toolbelt@9.6.0)
+        specifier: ^3.0.66
+        version: 3.0.66(@types/bluebird@3.5.42)(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(ts-toolbelt@9.6.0)
       crlf-normalize:
         specifier: ^1.0.26
         version: 1.0.26(ts-toolbelt@9.6.0)
@@ -111,8 +111,8 @@ importers:
         specifier: <14 >=13.4.2
         version: 13.4.3(@types/node@26.6.12)
       npm-init2:
-        specifier: ^3.0.59
-        version: 3.0.59(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(ts-toolbelt@9.6.0)
+        specifier: ^3.0.60
+        version: 3.0.60(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(ts-toolbelt@9.6.0)
       os-lang-locale:
         specifier: ^2.0.2
         version: 2.0.2(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)
@@ -1282,8 +1282,8 @@ packages:
   '@yarn-tool/find-root@2.0.37':
     resolution: {integrity: sha512-Qxor1ztCsv/Xfc1ijPw0W5na9yZ73mvtrsyjYo9G+cxiUjRd3ZJqIxCyY00OpbJyxxl5JnIvKuI9eWACSrSMsQ==}
 
-  '@yarn-tool/fix-all@3.0.56':
-    resolution: {integrity: sha512-NZkp48xJE6KNI0WxLDl05CddKBK8LJPcOOtF7kOW400/6aKDUie0dysFNY22RO5ZHVSB0fMVxWTb5PQ2yKWWCA==}
+  '@yarn-tool/fix-all@3.0.57':
+    resolution: {integrity: sha512-9TfTuGDFCIKhDm0yu+330OuAGnMBqMQuUBg6MeUyCMvJLBtrsNmhuK1sVd/Bf08W9bunwZALhTekniBe1yZFMw==}
     hasBin: true
 
   '@yarn-tool/fix-ws-versions@3.0.28':
@@ -1364,8 +1364,8 @@ packages:
   '@yarn-tool/semver-diff@2.0.30':
     resolution: {integrity: sha512-+4ZlPxpEliJyisDzGu2yiQf7ahrNbrbqhvN5YZ/f/DCnGxaRYsoNiETHogoeSMjsnmS9gy/ppDsVeMyRErtDbA==}
 
-  '@yarn-tool/setup-module-env@3.0.51':
-    resolution: {integrity: sha512-AFJKbNlmP2FVVEjJW5wUFQhypLJzccnLy52/I8sllhDCKz6C097wngn3USIjw35ZJC0l++25hzs3VMyCjSLzbQ==}
+  '@yarn-tool/setup-module-env@3.0.52':
+    resolution: {integrity: sha512-753uwrl4m0g+o2TTWUoq4BZ8k86hxJ0bKZZ+1SHednndgj00Ng50m2id2vy7ZsSPUnOmWryFzfROqgVos035TA==}
 
   '@yarn-tool/sort-lerna-json@3.0.19':
     resolution: {integrity: sha512-u70dRYAhVW3yu4M6Es9BPgPNBhJFNQyUgHeNTU70bpUP4vpU3aP2FBqi8QVHeCKR6iOjm2ybncfQ+wNioPK8Kg==}
@@ -1376,8 +1376,8 @@ packages:
   '@yarn-tool/sort-package-json-order@2.0.13':
     resolution: {integrity: sha512-GBL3fsrSZPzStL/XhwpWe/7Yd/qH6P9m/T5p6qB+LvZyltkfw1OIgiTYbkqysfIhpotqmDTI9YrlIA0q4XUovA==}
 
-  '@yarn-tool/static-file@3.0.50':
-    resolution: {integrity: sha512-JNfCbMNmvDFOx/bU3XrVXfepzPrdN5O4VWF/SponMXgTdLOQMQb6oyPeXSzercgP1yYUL/GEeuwfDfZ+EUSHsg==}
+  '@yarn-tool/static-file@3.0.51':
+    resolution: {integrity: sha512-orK7DeeEE2USwGvO/nBxJIEHce+iK4W13fIbCGR2l4ECb1Y+Kah4bpUkUdEUG8W8xk7tY4FE+q7miBDB2s7NeQ==}
 
   '@yarn-tool/table@2.0.31':
     resolution: {integrity: sha512-VfPX9bFfrSIf63H87fX87QYuVt2ltsco4IjgxHi54LVu7vZFSST0ST5H6W2os6u+1res64CkNkwkkgiBlpJ94Q==}
@@ -2034,8 +2034,8 @@ packages:
     resolution: {integrity: sha512-AdmX6xUzdNASswsFtmwSt7Vj8po9IuqXm0UXz7QKPuEUmPB4XyjGfaAr2PSuELMwkRMVH1EpIkX5bTZGRB3eCA==}
     engines: {node: '>=10'}
 
-  create-yarn-workspaces@3.0.65:
-    resolution: {integrity: sha512-4o40+oKXogNdJAlTJlqLGmA90dMDa7u93zUe/ICrcoWiopMHHexBL0rv7F/uZ2M0cFXG5+ucMFAXefCBg8yfcg==}
+  create-yarn-workspaces@3.0.66:
+    resolution: {integrity: sha512-9lqEk8yKgcBMq1ZyPqabgmtO0ergmCBJrXPdC2vtPUV9ONOYCMm4JEersiNBf2jdZlZUryRU0yWQGA74oV90zw==}
     hasBin: true
 
   crlf-normalize@1.0.26:
@@ -3677,8 +3677,8 @@ packages:
     engines: {node: '>=10.17'}
     hasBin: true
 
-  npm-init2@3.0.59:
-    resolution: {integrity: sha512-cLCY4lvtraCmBiw+Wg3ZjxBcf4xOUTMBEgS8XfKZPYzEu6ohAOHxfyuM+YJpZ83C47ZUM4FY+t+EB2XM+bXD4Q==}
+  npm-init2@3.0.60:
+    resolution: {integrity: sha512-29WOH3xoq0j2tziFiHcFUVgdvZ6pSp6MVT+/VkFikBlCGSzAnfUor1CPZC1gXUNdtBRwBaqKNeY2JrGJS/7CEQ==}
     hasBin: true
 
   npm-install-checks@4.0.0:
@@ -6354,7 +6354,7 @@ snapshots:
     transitivePeerDependencies:
       - ts-toolbelt
 
-  '@yarn-tool/fix-all@3.0.56(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(ts-toolbelt@9.6.0)':
+  '@yarn-tool/fix-all@3.0.57(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(ts-toolbelt@9.6.0)':
     dependencies:
       '@ts-type/package-dts': 3.0.24(ts-toolbelt@9.6.0)
       '@yarn-tool/find-root': 2.0.37(ts-toolbelt@9.6.0)
@@ -6366,8 +6366,8 @@ snapshots:
       '@yarn-tool/pkg-hosted-info': 3.0.23(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(ts-toolbelt@9.6.0)
       '@yarn-tool/pkg-readme-tpl': 1.0.16
       '@yarn-tool/require-resolve': 4.0.20(ts-toolbelt@9.6.0)
-      '@yarn-tool/setup-module-env': 3.0.51(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)
-      '@yarn-tool/static-file': 3.0.50(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)
+      '@yarn-tool/setup-module-env': 3.0.52(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)
+      '@yarn-tool/static-file': 3.0.51(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)
       '@yarn-tool/types': 1.0.28
       '@yarn-tool/write-package-json': 1.0.24
       '@yarn-tool/ws-scope': 3.0.24(ts-toolbelt@9.6.0)
@@ -6696,12 +6696,12 @@ snapshots:
       - debug
       - ts-toolbelt
 
-  '@yarn-tool/setup-module-env@3.0.51(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)':
+  '@yarn-tool/setup-module-env@3.0.52(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)':
     dependencies:
       '@ts-type/package-dts': 3.0.24(ts-toolbelt@9.6.0)
       '@yarn-tool/find-root': 2.0.37(ts-toolbelt@9.6.0)
       '@yarn-tool/pkg-entry-util': 3.0.41(ts-toolbelt@9.6.0)
-      '@yarn-tool/static-file': 3.0.50(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)
+      '@yarn-tool/static-file': 3.0.51(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)
       dot-values2: 2.0.7(ts-toolbelt@9.6.0)
       tslib: 2.9.1
     transitivePeerDependencies:
@@ -6735,7 +6735,7 @@ snapshots:
     transitivePeerDependencies:
       - ts-toolbelt
 
-  '@yarn-tool/static-file@3.0.50(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)':
+  '@yarn-tool/static-file@3.0.51(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)':
     dependencies:
       '@yarn-tool/find-root': 2.0.37(ts-toolbelt@9.6.0)
       '@yarn-tool/ignore': 1.0.17(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)
@@ -7748,7 +7748,7 @@ snapshots:
       path-type: 4.0.0
       yaml: 1.10.3
 
-  create-yarn-workspaces@3.0.65(@types/bluebird@3.5.42)(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(ts-toolbelt@9.6.0):
+  create-yarn-workspaces@3.0.66(@types/bluebird@3.5.42)(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(ts-toolbelt@9.6.0):
     dependencies:
       '@bluelovers/tsconfig': 2.0.3
       '@clack/prompts': 1.9.0
@@ -7756,10 +7756,10 @@ snapshots:
       '@types/jest': 30.0.0
       '@types/node': 26.6.12
       '@yarn-tool/find-root': 2.0.37(ts-toolbelt@9.6.0)
-      '@yarn-tool/fix-all': 3.0.56(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(ts-toolbelt@9.6.0)
+      '@yarn-tool/fix-all': 3.0.57(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(ts-toolbelt@9.6.0)
       '@yarn-tool/pkg-entry-util': 3.0.41(ts-toolbelt@9.6.0)
       '@yarn-tool/require-resolve': 4.0.20(ts-toolbelt@9.6.0)
-      '@yarn-tool/static-file': 3.0.50(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)
+      '@yarn-tool/static-file': 3.0.51(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)
       '@yarn-tool/ws-find-up-paths': 1.0.35(ts-toolbelt@9.6.0)
       debug-color2: 1.3.2(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)
       fast-glob: 3.3.3
@@ -9821,11 +9821,11 @@ snapshots:
       - bluebird
       - supports-color
 
-  npm-init2@3.0.59(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(ts-toolbelt@9.6.0):
+  npm-init2@3.0.60(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(ts-toolbelt@9.6.0):
     dependencies:
       '@ts-type/package-dts': 3.0.24(ts-toolbelt@9.6.0)
       '@yarn-tool/find-root': 2.0.37(ts-toolbelt@9.6.0)
-      '@yarn-tool/fix-all': 3.0.56(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(ts-toolbelt@9.6.0)
+      '@yarn-tool/fix-all': 3.0.57(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(ts-toolbelt@9.6.0)
       '@yarn-tool/init-path': 2.0.18(ts-toolbelt@9.6.0)
       '@yarn-tool/is-builtin-module': 1.0.34
       '@yarn-tool/node-modules-link': 3.0.26(ts-toolbelt@9.6.0)
@@ -9833,8 +9833,8 @@ snapshots:
       '@yarn-tool/pkg-git-info': 2.0.14(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(ts-toolbelt@9.6.0)
       '@yarn-tool/pkg-hosted-info': 3.0.23(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(ts-toolbelt@9.6.0)
       '@yarn-tool/pkg-readme-tpl': 1.0.16
-      '@yarn-tool/setup-module-env': 3.0.51(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)
-      '@yarn-tool/static-file': 3.0.50(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)
+      '@yarn-tool/setup-module-env': 3.0.52(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)
+      '@yarn-tool/static-file': 3.0.51(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)
       '@yarn-tool/types': 1.0.28
       '@yarn-tool/update-notifier': 1.0.55(ts-toolbelt@9.6.0)
       '@yarn-tool/workspaces-project': 3.0.35(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@10.2.2))(ts-toolbelt@9.6.0)
